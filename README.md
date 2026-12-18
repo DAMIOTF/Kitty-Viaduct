@@ -2,7 +2,7 @@
 
 A Kitty setup for Arch Linux with a custom tab bar, a Bash prompt and a tiny pixel art editor.
 
-![Viaduct with two tabs and its pixel art welcome screen](docs/viaduct.png)
+![Hello World!](docs/viaduct.png)
 
 ## Install
 
