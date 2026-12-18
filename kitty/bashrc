@@ -1,0 +1,5 @@
+# Kitty reads this file only for Viaduct sessions.
+if [[ -r ~/.bashrc ]]; then
+    source ~/.bashrc
+fi
+source "${BASH_SOURCE[0]%/*}/prompt.bash"

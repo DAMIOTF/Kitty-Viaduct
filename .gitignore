@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.zip
+*.tar.gz
+/kitty/gallery/
+/kitty/viaduct.ansi
+/kitty/viaduct.conf
+/kitty/backup-*/
